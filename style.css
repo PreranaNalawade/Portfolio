@@ -1,0 +1,354 @@
+/* =========================
+   Base Reset & Body
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #FFF8F0;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   Navbar
+========================= */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #A3CEF1;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+     margin-right: 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+ 
+}
+
+nav ul li a:hover {
+    color: #FFB6B9;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger div {
+    width: 25px;
+    height: 3px;
+    background: #333;
+    margin: 4px 0;
+    border-radius: 2px;
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10rem 2rem;
+    background: linear-gradient(135deg, #A3CEF1, #FFB6B9);
+    color: #fff;
+    height: 650px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-section .highlight {
+    color: #fff;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.hero-section .btn {
+    background: #FFB6B9;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-section .btn:hover {
+    background: #FFC1C9;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   Sections
+========================= */
+section {
+    padding: 6rem 2rem;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: #A3CEF1;
+    position: relative;
+}
+
+section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #FFB6B9;
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+}
+
+/* =========================
+   About Section
+========================= */
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.about-content img {
+    width: 200px;
+    border-radius: 50%;
+    border: 5px solid #FFB6B9;
+    transition: transform 0.5s;
+}
+
+.about-content img:hover {
+    transform: scale(1.05);
+}
+
+.about-content p {
+    max-width: 600px;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* =========================
+   Skills Section
+========================= */
+.skills-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.skill {
+    background: #fff;
+    color: #333;
+    padding: 0.7rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 500;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: scale(1.1);
+    background: #A3CEF1;
+    color: #fff;
+}
+
+/* =========================
+   Projects Section
+========================= */
+.projects-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 15px;
+    width: 300px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.15);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.project-card h3 {
+    color: #A3CEF1;
+    margin: 1rem;
+}
+
+.project-card p {
+    margin: 0 1rem 1rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.project-card a {
+    display: block;
+    text-align: center;
+    margin: 0 1rem 1rem;
+    padding: 0.5rem 0;
+    background: #FFB6B9;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.project-card a:hover {
+    background: #FFC1C9;
+}
+
+/* =========================
+   Education Section
+========================= */
+ul {
+    list-style: none;
+    max-width: 800px;
+    margin: auto;
+}
+
+ul li {
+    background: #fff;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1rem;
+    border-left: 5px solid #FFB6B9;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+ul li:hover {
+    transform: scale(1.02);
+}
+
+/* =========================
+   Contact Section
+========================= */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+    gap: 1rem;
+}
+
+form input,
+form textarea {
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+form button {
+    padding: 1rem;
+    border: none;
+    border-radius: 50px;
+    background: #A3CEF1;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #8CC7E5;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #FFF8F0;
+    color: #333;
+}
+
+footer .socials {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        gap: 1rem;
+        background: #fff;
+        position: absolute;
+        top: 60px;
+        right: 2rem;
+        padding: 1rem;
+        border-radius: 10px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
